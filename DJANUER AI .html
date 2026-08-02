@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DJATETH WEBSITE</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0d899a;
+            padding: 20px;
+        }
+        DIV{
+          COLOR:WHITE;
+          BORDER-RADIUS:30PX;
+          background-color: #c4fbef;
+        }
+        .container {
+            max-width: 700px;
+            margin: auto;
+            COLOR:#1205ad;
+            BORDER-RADIUS:20px;
+            text-align: CENTER;
+        }
+        input {
+            width: 75%;
+            padding: 10px;
+        }
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+        #results {
+            margin-top: 20px;
+            background: white;
+            padding: 25px;
+            border-radius: 1px;
+        }
+        .sidebar{
+          padDING:20PX;
+          BORDER-RADIUS:40;
+          background-color: #05a7a5;
+          color:white;
+          text-align: center;
+          align-self:30px;
+        }
+    </style>
+</head>
+<body>
+
+<H1><div class="container">DJANUER'S A1
+  </H1><div>
+
+
+    <script>
+async function searchGoogle() {
+    const API_KEY = "AIzaSyCRL9nQi9V5kgvFNIzLpGMX-3QWa3x7E_Q";
+    const CX = "346a1a0ae5bf94dfe";
+    const query = document.getElementById("gcse-search").value;
+
+    const url = `https://www.googleapis.com/customsearch/v1?key=${API_KEY}&cx=${CX}&q=${encodeURIComponent(query)}`;
+
+    const response = await fetch(url);
+    const data = await response.json();
+
+    console.log(data);
+}
+  
+}
+</script>
+<script async src="https://cse.google.com/cse.js?cx=346a1a0ae5bf94dfe">
+</script>
+<div class="gcse-search"></div>
+
+</body>
+</html>
